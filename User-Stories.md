@@ -87,5 +87,5 @@ I can create a badge for our brewery
 
 ## Read a Badge
 - As a _user_ I want to be able to view the selection of badges I can get for a drink. 
-- When I'm on /api/drinks
+- When I'm on /api/drinks I want to be able to see the badges available. 
  
