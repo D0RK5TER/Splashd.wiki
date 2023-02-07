@@ -32,7 +32,7 @@ As an unauthorized and unregistered user, I would want the home page to have a c
 
 # Drinks/Beers
 ## Create Drinks
-- As a _logged in user_, I want to be able to access a form for posting new drinks.
+- As a _owner of a brewery_, I want to be able to access a form for posting new drinks.
 - The form should have clear entries for Drinks/Beer name, brewery origin, ABV content
 - The form should have a button for submission of a new Drink/Beer upon passing validations.
 - If offered invalid credentials, an error would inform me of any specific credentials that need editing to pass validations. 
@@ -69,23 +69,23 @@ As an unauthorized and unregistered user, I would want the home page to have a c
 I can click "Delete" to discard a review I previously made. 
 
 # Breweries
-## Create a Venue
-- As a _logged in user_, I want to be able to create a brewery upon submission of a "post venue" button.
-- The "post venue" button should have the following credentials: name of brewery and location.
+## Create a Breweries
+- As a _logged in user_, I want to be able to create a brewery upon submission of a "post Breweries" button.
+- The "post Breweries" button should have the following credentials: name of brewery and location.
 - Upon invalid credentials, an error should notify the user of which credentials to edit to pass validations. 
 
-## Read a Venue
-- As a _logged in or logged out user_, I want to be able to view a list of Venues and a specific venuethat is associated with a specific drink.
-- The Venue page should also have information that was provided in the credentials in name and location. 
+## Read a Breweries
+- As a _logged in or logged out user_, I want to be able to view a list of Breweries and a specific Brewery that is associated with a specific drink.
+- The Brewery page should also have information that was provided in the credentials in name and location. 
 
 
 # Badges
 ## Create a Badge
-- As an _owner of a spot_, I want to be able to create a badge for our spot, if a user leaves a review.
+- As an _owner of a brewery, I want to be able to create a badge for our spot, if a user leaves a review.
 - When I'm on /api/brewery/:breweryid/badge
 I can create a badge for our brewery
 
 ## Read a Badge
-- As a _logged in user_, I want to be able to view all the badges I received from leaving reviews at breweries. 
-- When I'm on /api/user/badges
-I can view the selection of badges I have accrued. 
+- As a _user_ I want to be able to view the selection of badges I can get for a drink. 
+- When I'm on /api/drinks
+ 
