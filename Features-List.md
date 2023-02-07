@@ -16,8 +16,8 @@ Splashd is a Untapped Clone, is a website for users to search by drinks or brewe
 
 ## 4. Breweries 
 - Owners can create a brewery, to sort out their selection of drinks
-- Users can read a list of breweries available to them
+- Users can read a list of drinks in breweries available to them
 
 ## 5. Badges
-- Owners can create badges for users that visit and review their location
-- Users can view the selection of badges they have accumulated for their experiences and reviews. 
+- Owners of breweries can create badges for users that visit and review their location
+- Users can view the selection of badges they can receive for a certain drink. 
