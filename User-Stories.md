@@ -81,7 +81,7 @@ I can click "Delete" to discard a review I previously made.
 
 # Badges
 ## Create a Badge
-- As an _owner of a brewery, I want to be able to create a badge for our spot, if a user leaves a review.
+- As an _owner of a brewery_, I want to be able to create a badge for our spot, if a user leaves a review.
 - When I'm on /api/brewery/:breweryid/badge
 I can create a badge for our brewery
 
