@@ -50,6 +50,8 @@ As an unauthorized and unregistered user, I would want the home page to have a c
 
 ## Create Reviews
 - As a _logged in user_, I wanted to be able to post new reviews.
+- Create Review form would have the proper credential input fields needed as well as a sliding scale of ratings.
+- Invalid credentials would prompt an error and fail submission until the credentials passed validations.
 - When I'm on the /api/drinks/:drinksId/review
    I can write and submit a new Review
 
