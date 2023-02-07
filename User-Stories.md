@@ -5,7 +5,7 @@
 ## Signup Form
 - When the sign up form is displayed:
 - I would want to be able to input a username, password, email, first name, last name, country of origin, and birthdate, along with an optional input for location and gender. 
-- The Submit (Create Account) button should be clearly displayed and navigate to a user profile page with badges, reviews, drinks, checked in locations, and any breweries owned. (ACTUAL SITE HAS NEARBY EVENTS ETC, BUT MAYBE WE CAN PUT THESE FEATURES ON THE PROFILE?)
+- The Submit (Create Account) button should be clearly displayed and navigate to a user profile page with badges, reviews, drinks, checked in locations, and any breweries owned. 
 ## Signup Form Submission
 - When the sign up form is submitted:
 - The completion and correct validation of the submission of the sign up form should automatically log in the new user and now grant authentication for the features listed below. 
