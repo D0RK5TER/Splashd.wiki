@@ -1,0 +1,23 @@
+# MVP List
+Splashd is a Untapped Clone, is a website for users to search by drinks or breweries, while being able to leave reviews on their experiences. User will also be able to earn badges from breweries for leaving a detailed review on their experience!
+
+## 1. New Account Creation, Log In, Log Out, Demo/Guest Login
+- Users can sign up, log in, and log out
+- Users can use a demo log in to try the site
+- Users can't use certain features without logging in (create a brewery, create a badge)
+
+## 2. Drinks
+- Users can view a selection of drinks available to them
+- Owners can create a drink in their brewery, update the drinks, and delete them
+
+## 3. Reviews
+- Users can create, update, and delete their reviews
+- Even if you are not logged in, you are able to view the reviews of drinks
+
+## 4. Breweries 
+- Owners can create a brewery, to sort out their selection of drinks
+- Users can read a list of breweries available to them
+
+## 5. Badges
+- Owners can create badges for users that visit and review their location
+- Users can view the selection of badges they have accumulated for their experiences and reviews. 
