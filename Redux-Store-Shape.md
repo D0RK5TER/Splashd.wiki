@@ -1,35 +1,10 @@
 # Splashd Redux Store Shape:
 ```
 store = {
-  session: {},
-  drinkReviews: {
-    [reviewId]: {
-        reviewData,
-        User: {
-          userData,
-        },
-    }
-  },
-  allDrinks: {
-    [drinkId]: {
-       ...drinkData,
-    }
-  }
-  singleDrink: {
-    ...drinkData,
-  },
-  singleBrewery: {
-    ...breweryData,
-  },
-  allBadges: {
-    drinkId: [
-       ...allBadgesData,
-    ]
-  },
-  sessionBadges: {
-     sessionId: [
-     ...userAchievedBadgesId
-     ],
-  }
+  session: {}
+  drinks: { byId: {}, allDrinks: [...list of drink obj]},
+  reviewOfDrinks: { byId: {}, allReviews: [...list of review for drinks]},
+  brewery: { byId: {} },
+  badges: { byId: {}, allBadges: [...list of all badges]},
 }
 ```
