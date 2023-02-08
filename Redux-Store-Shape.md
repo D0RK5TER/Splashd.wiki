@@ -1,5 +1,5 @@
 # Splashd Redux Store Shape:
-```
+```js
 store = {
   session: {}
   drinks: { byId: {}, allDrinks: [...list of drink obj]},
