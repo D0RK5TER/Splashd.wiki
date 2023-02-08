@@ -13,9 +13,9 @@ Splashd is a Untapped Clone, is a website for users to search by drinks or brewe
 - Owners can create a delete in their brewery
 
 ## 3. Reviews
-- Users can create a review, update
-- Users can update a review 
-- Users can delete a review
+- Users can create a review of a drink
+- Users can update a review of a drink
+- Users can delete a review of a drink
 - Even if you are not logged in, you are able to view the reviews of drinks
 
 ## 4. Breweries 
