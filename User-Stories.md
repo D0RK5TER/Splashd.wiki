@@ -83,6 +83,8 @@ As an unauthorized and unregistered user, I would want the home page to have a c
 - As a _logged in or logged out user_, I want to be able to view a specific Brewery and a list of its associated drinks.
 - The Brewery page should also have information that was provided in the credentials in name and location. 
 
+## Edit a Brewery
+- As a logged in owner of a brewery, I want to be able to edit a brewery if needed.
 
 # Badges
 ## Create a Badge
@@ -93,4 +95,7 @@ As an unauthorized and unregistered user, I would want the home page to have a c
 
 ## Earn Badge
 - As a user I will be able to earn a badge for a drink the first time I check-in for it. 
+
+## Delete Badge
+- As an owner, on my brewery I want to be able to delete badges associated with the beer.
  
